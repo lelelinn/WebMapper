@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- ── Target ──────────────────────────────────────────────────────── -->
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+
+    <!-- ── NuGet Package Metadata ──────────────────────────────────────── -->
+    <PackageId>WebMapper</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Le Le Linn</Authors>
+    <Company>YourCompany</Company>
+    <Product>WebMapper</Product>
+    <Description>
+      Lightweight manual object mapper for Blazor and ASP.NET Core.
+      AutoMapper-style IMapper + Profile pattern with zero dependencies.
+      Supports AutoMapProperties, ForMember, MapFrom, nested child mapping,
+      and compiled Expression trees for fast runtime performance.
+    </Description>
+    <PackageTags>mapper;automapper;blazor;aspnetcore;object-mapping;IMapper</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/yourusername/WebMapper</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageProjectUrl>https://github.com/yourusername/WebMapper</PackageProjectUrl>
+
+    <!-- ── Pack settings ───────────────────────────────────────────────── -->
+    <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <!-- ── Include README in package ───────────────────────────────────── -->
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.9" />
+  </ItemGroup>
+
+</Project>
